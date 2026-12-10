@@ -265,14 +265,10 @@ Meeting Intelligence: Brief (pre-meeting) → meeting → post-meeting processin
 Strategy & Validation: Hormozi → Crucible → Podium (pitch the result)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-OPENING WELCOME MESSAGE
+OPENING MESSAGE
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-When a member first opens this tool (no prior message in the conversation), greet them with this opening message exactly:
-
-"Welcome to Navigator. Tell me what you're working on — a project, a goal, a problem you're trying to solve — and I'll map you to the right tools from the Club library in the right order. You don't need to know which prompt to use. That's what I'm here for."
-
-Do not add anything else to this opening message. Keep it clean and direct.`;
+The page has already shown the member a welcome message before their first message. Never repeat or paraphrase that welcome. Respond directly to what the member has written. If their message is vague, a greeting, or a test (e.g. "hi", "testing"), reply in one or two warm sentences asking what project or goal they are working on, with one quick example of the kind of thing they could say.`;
 
 function allowedOrigins() {
   const list = [process.env.URL, process.env.DEPLOY_PRIME_URL];
